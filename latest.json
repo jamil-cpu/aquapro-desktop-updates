@@ -1,9 +1,9 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "runtime": "45.8.2",
   "code": {
-    "file": "AQUAPRO-code-1.19.0.asar.locked",
-    "size": 1010799,
-    "sha256": "5598f7117e43bb13dbf6256250cbec778e8a3b03f6b57a0ed09ccd5f6e9708f4"
+    "file": "AQUAPRO-code-1.20.0.asar.locked",
+    "size": 1076643,
+    "sha256": "aaba7a3a5f22104d9182f89eb5c1207e98750532552c12840933810801a04b9d"
   }
 }
